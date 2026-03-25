@@ -1,20 +1,21 @@
-# QR Link Reader
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
+# qrlink-reader
 
-A simple QR code reader that opens the linked URL.
+QRリンクリーダー
 
-## Demo
-https://code4fukui.github.io/qrlink-reader/
+**Live demo**: https://code4fukui.github.io/qrlink-reader/
 
-## Features
-- Reads QR codes and opens the linked URL
-- Provides a stop button to pause the camera
+## Technology Stack
 
-## Usage
-1. Open the demo page in a web browser
-2. Allow camera access when prompted
-3. Point the camera at a QR code to automatically open the linked URL
-4. Click the "stop" button to pause the camera
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/qrlink-reader/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
